@@ -35,6 +35,8 @@ export interface NavSection {
   items: NavItem[]
 }
 
+export type PageKey = NavItem["path"]
+
 export const navSections: NavSection[] = [
   {
     key: "overview",
