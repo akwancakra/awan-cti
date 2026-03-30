@@ -1,0 +1,1 @@
+export { useIocStore, useAppStore } from './iocStore'
